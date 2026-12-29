@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480">
+
+      <rect width="360" height="480" fill="#1C191B"/>
+      <circle cx="180" cy="210" r="120" fill="none" stroke="#EF4444" stroke-opacity="0.35" stroke-width="1.5"/>
+      <path d="M180 95 C205 95, 222 115, 218 145 C238 175, 248 250, 265 360 L195 360 L185 265 L165 360 L105 360 C122 255, 134 175, 152 145 C146 115, 158 95, 180 95 Z" fill="#2B2629" stroke="#F4F4F5" stroke-width="1.5"/>
+      <path d="M148 175 Q180 200 220 170" fill="none" stroke="#EF4444" stroke-width="3"/>
+      <text x="32" y="446" fill="#A1A1AA" font-family="sans-serif" font-size="11" letter-spacing="2">GESTURE &amp; DRAPERY</text>
+    
+</svg>

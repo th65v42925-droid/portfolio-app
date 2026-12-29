@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 450" width="360" height="450">
+
+      <rect width="360" height="450" fill="#151518"/>
+      <rect x="24" y="24" width="312" height="402" fill="none" stroke="#3F3F46" stroke-width="1"/>
+      <text x="40" y="98" fill="#F4F4F5" font-family="sans-serif" font-weight="700" font-size="54" letter-spacing="-3">NOIR</text>
+      <rect x="40" y="118" width="280" height="210" fill="#232329"/>
+      <circle cx="180" cy="223" r="62" fill="#EF4444" opacity="0.9"/>
+      <circle cx="205" cy="223" r="48" fill="#151518"/>
+      <text x="40" y="366" fill="#E4E4E7" font-family="sans-serif" font-weight="600" font-size="14">ISSUE 04 · VISUAL DESIGN</text>
+      <text x="40" y="390" fill="#71717A" font-family="sans-serif" font-size="12">TYPOGRAPHY &amp; CONTRAST</text>
+    
+</svg>

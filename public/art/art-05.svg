@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 450" width="360" height="450">
+
+      <rect width="360" height="450" fill="#19191D"/>
+      <path d="M0 300 Q180 120 360 280 L360 450 L0 450 Z" fill="#23232A"/>
+      <path d="M0 360 Q180 210 360 350 L360 450 L0 450 Z" fill="#121215"/>
+      <circle cx="248" cy="116" r="34" fill="#EF4444"/>
+      <text x="32" y="72" fill="#F4F4F5" font-family="sans-serif" font-weight="700" font-size="32" letter-spacing="-1">EXHIBITION</text>
+      <text x="32" y="104" fill="#A1A1AA" font-family="sans-serif" font-size="14" letter-spacing="3">2026 · TAIPEI</text>
+      <rect x="32" y="394" width="110" height="3" fill="#EF4444"/>
+    
+</svg>
